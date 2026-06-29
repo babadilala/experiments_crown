@@ -1,0 +1,4 @@
+cd /home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown
+bash 03_runs/crown_E25_iou_aware_candidate_selection/run_e25_pipeline.sh --limit-images 2
+bash 03_runs/crown_E25_iou_aware_candidate_selection/run_e25_pipeline.sh --force
+

@@ -1,0 +1,1 @@
+python3 10_scripts/data/export_benchmark_yolo_det_labels.py --overwrite > 03_runs/crown_E00_export_yolo_det_labels/log.txt 2>&1

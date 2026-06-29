@@ -1,0 +1,21 @@
+item,value
+benchmark_image_count,155
+benchmark_bbox_file_count,155
+benchmark_polygon_file_count,155
+raw_label_classes,"{'Eucalyptus': 4103, 'Eucalyptus_truncated': 1405, 'Eucalyptus_uncertain': 57, 'eucalyptus': 3427, 'eucalyptus_truncated': 949, 'eucalyptus_uncertain': 50}"
+normalized_label_classes,"{'eucalyptus': 7530, 'eucalyptus_truncated': 2354, 'eucalyptus_uncertain': 107}"
+yolo_det_label_file_count,59
+yolo_seg_label_file_count,59
+yolo_det_class_counter,{'0': 3294}
+yolo_seg_class_counter,{'0': 3294}
+benchmark_images_without_yolo_det_label,96
+benchmark_images_without_yolo_seg_label,96
+yolo_det_labels_without_benchmark_image,0
+yolo_seg_labels_without_benchmark_image,0
+paired_yolo_image_count,59
+gt_instances_in_yolo_subset,3589
+det_count_mismatch_file_count,42
+seg_count_mismatch_file_count,42
+det_format_error_count,0
+seg_format_error_count,0
+low_det_iou_file_count_lt_0.95,57

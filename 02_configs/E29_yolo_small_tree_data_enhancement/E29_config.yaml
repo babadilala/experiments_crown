@@ -1,0 +1,44 @@
+experiment:
+  id: E29_yolo_small_tree_data_enhancement
+  name: small_tree_resampling_augmentation
+  purpose: >
+    Improve YOLO crown recall by increasing the effective frequency of
+    small-tree training samples while keeping validation/test region-blocked
+    splits unchanged.
+  baseline_dataset: 01_data/yolo_detection_v2_single_class
+
+paths:
+  source_dataset: 01_data/yolo_detection_v2_single_class
+  output_dataset: 01_data/yolo_detection_v3_small_tree_aug
+  run_dir: 03_runs/crown_E29_yolo_small_tree_data_enhancement
+  metrics_dir: 05_metrics/E29_yolo_small_tree_data_enhancement
+  report_path: 09_reports/E29_yolo_small_tree_data_enhancement_report.md
+
+small_tree:
+  # Same threshold used by E12 for small-crown candidates.
+  area_threshold_pixels: 2860.0
+  # Images with a high fraction of small boxes get stronger augmentation.
+  high_small_ratio: 0.45
+  medium_small_ratio: 0.25
+
+augmentation:
+  # Label-safe full-image transforms. Val/test are never augmented.
+  high_small_transforms:
+    - hflip
+    - vflip
+    - brightness_up
+    - brightness_down
+  medium_small_transforms:
+    - hflip
+    - brightness_up
+  low_small_transforms:
+    - hflip
+
+training_recommendation:
+  model: yolo11n.pt
+  imgsz: 512
+  epochs_stage1: 50
+  epochs_full: 100
+  batch: 8
+  device: 0
+  conf_for_downstream_sam2: 0.20

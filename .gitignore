@@ -1,0 +1,107 @@
+# Python/runtime
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local agent/editor state
+.codex/
+.agents/
+.vscode/
+.idea/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Large datasets and private/raw annotations
+01_data/**
+!01_data/
+!01_data/**/
+!01_data/**/README.md
+!01_data/**/*.yaml
+!01_data/**/*.yml
+!01_data/**/*split*.txt
+!01_data/**/train.txt
+!01_data/**/val.txt
+!01_data/**/test.txt
+!01_data/**/dataset_stats.csv
+
+# Model weights and training artifacts
+08_weights/**
+models/**
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+*.ckpt
+
+# Prediction outputs and generated visualizations
+04_predictions/**
+predictions/**
+06_visualizations/**
+07_error_analysis/**/E*_*/**/*.png
+07_error_analysis/**/E*_*/**/*.jpg
+07_error_analysis/**/E*_*/**/*.jpeg
+results/previews/**
+
+# Converted datasets and framework run outputs
+datasets/**
+runs/**
+
+# Heavy images/rasters anywhere
+*.tif
+*.tiff
+*.bmp
+
+# Office/binary drafts are kept locally unless explicitly exported to markdown/pdf
+*.docx
+*.wps
+
+# Keep run metadata but ignore bulky run artifacts
+03_runs/**
+!03_runs/
+!03_runs/**/
+!03_runs/**/command*.txt
+!03_runs/**/notes.md
+!03_runs/**/env.txt
+!03_runs/**/*.sh
+03_runs/**/weights/**
+03_runs/**/*.pt
+03_runs/**/*.pth
+03_runs/**/*.png
+03_runs/**/*.jpg
+03_runs/**/*.jpeg
+
+# Common archive/log clutter
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.tmp
+*.bak
+
+# Very large experiment detail tables; keep summaries/final tables in git
+**/candidate_table*.csv
+**/*candidate*_scored*.csv
+**/*scored_candidates*.csv
+**/*all_split_selections*.csv
+**/*test_selections_all_methods*.csv
+**/*per_instance*.csv
+**/*filter_log.csv
+**/*feature_log.csv
+**/*box_keep_log.csv
+**/error_labels.csv
+
+# Demo generated images
+10_scripts/final_pipeline_demo/demo_outputs/
+
+# Optional local recycle bin for manual cleanup
+recycle_bin/

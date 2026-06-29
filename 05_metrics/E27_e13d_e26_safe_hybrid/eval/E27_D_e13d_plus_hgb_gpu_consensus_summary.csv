@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note,Boundary_F1,TP,FP,FN
+E27_D_e13d_plus_hgb_gpu_consensus,E27_D_e13d_plus_hgb_gpu_consensus,benchmark_v1_region_blocked_test,E10_E12_boxes,sam2_iou_selector,0.800359,0.887203,0.887953,0.854174,0.870736,0.854174,155,0,iou_threshold=0.5; gt=2839; pred=2731; matched=2425,0.7662625483427458,2425,306,414

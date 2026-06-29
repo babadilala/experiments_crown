@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E19_eucalyptus_crown_morphology_filter,morphology_filter,benchmark_v1,E13_D_plus_morphology_filter,yolo_sam2_postprocess,0.798921,0.8861,0.90453,0.85537,0.879263,0.85537,472,0,iou_threshold=0.5; gt=9991; pred=9448; matched=8546

@@ -1,0 +1,11 @@
+experiment_id,image_id,gt_count,pred_count,matched_count,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E07_A_sam3_prompt_smoke_10_mixed,box标注投影后_r0000_c0001,6,0,0,0.0,0.0,0.0,0.0,0.0,0.0,1,0,
+E07_A_sam3_prompt_smoke_10_mixed,box标注投影后_r0000_c0002,30,0,0,0.0,0.0,0.0,0.0,0.0,0.0,2,0,
+E07_A_sam3_prompt_smoke_10_mixed,box标注投影后_r0000_c0003,22,0,0,0.0,0.0,0.0,0.0,0.0,0.0,7,0,
+E07_A_sam3_prompt_smoke_10_mixed,box标注投影后_r0001_c0000,2,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,
+E07_A_sam3_prompt_smoke_10_mixed,box标注投影后_r0001_c0001,22,0,0,0.0,0.0,0.0,0.0,0.0,0.0,8,0,
+E07_A_sam3_prompt_smoke_10_mixed,夹江桉树林正射202306_Clip2_r0000_c0000,68,0,0,0.0,0.0,0.0,0.0,0.0,0.0,16,0,
+E07_A_sam3_prompt_smoke_10_mixed,夹江桉树林正射202306_Clip2_r0000_c0001,73,1,1,0.90358,0.949348,1.0,0.013699,0.027027,0.013699,14,0,
+E07_A_sam3_prompt_smoke_10_mixed,夹江桉树林正射202306_Clip2_r0000_c0002,75,35,35,0.847807,0.915849,1.0,0.466667,0.636364,0.466667,20,0,
+E07_A_sam3_prompt_smoke_10_mixed,夹江桉树林正射202306_Clip2_r0000_c0003,74,69,68,0.861876,0.925344,0.985507,0.918919,0.951049,0.918919,5,0,
+E07_A_sam3_prompt_smoke_10_mixed,夹江桉树林正射202306_Clip2_r0000_c0004,74,72,71,0.850153,0.917708,0.986111,0.959459,0.972603,0.959459,1,0,

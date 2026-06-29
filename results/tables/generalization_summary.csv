@@ -1,0 +1,2 @@
+method,method_key,images,TP,FP,FN,Precision,Recall,F1,IoU,Dice,Match Rate,mean_image_F1,gt_instances,pred_instances,dataset
+source_test,source_test,155,8552,896,1439,0.9051651143099069,0.8559703733360025,0.8798806522969289,0.7983778667940046,0.8857617749402252,0.8559703733360025,0.8308551669481874,9991,9448,source_test

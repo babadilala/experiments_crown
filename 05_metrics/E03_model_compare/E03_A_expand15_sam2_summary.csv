@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E03_A_expand15_sam2,sam2,benchmark_v1,raw_box,sam2,0.832374,0.907599,0.993357,0.987789,0.990565,0.987789,24,0,iou_threshold=0.5; gt=9991; pred=9935; matched=9869

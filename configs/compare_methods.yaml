@@ -1,0 +1,64 @@
+project_root: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown"
+
+train_image_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/01_data/yolo_detection_v2_single_class/images/train"
+train_ann_path: ""
+val_image_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/01_data/yolo_detection_v2_single_class/images/val"
+val_ann_path: ""
+test_image_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/01_data/benchmark_v1/images"
+test_ann_path: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/01_data/benchmark_v1/gt_polygons"
+
+yolo_box_path: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/04_predictions/E10_B_conf020_iou070_yolo/bboxes"
+sam2_box_source: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/04_predictions/E10_B_conf020_iou070/masks"
+ours_source: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/04_predictions/E13_combined_best_strategy/E13_D_best_E10_plus_E11_plus_E12/masks"
+
+output:
+  dataset_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/datasets"
+  model_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/models"
+  prediction_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions"
+  result_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/results"
+
+methods:
+  unet:
+    name: "U-Net"
+    model_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/models/unet"
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_unet"
+
+  deeplabv3plus:
+    name: "DeepLabV3+"
+    model_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/models/deeplabv3plus"
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_deeplabv3plus"
+
+  mask_rcnn:
+    name: "Mask R-CNN"
+    model_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/models/mask_rcnn"
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_mask_rcnn"
+
+  yolo_seg:
+    name: "YOLO-seg"
+    model_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/models/yolo_seg"
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_yolo_seg"
+
+  sam2_box:
+    name: "SAM2 box"
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_sam2_box"
+
+  zstreeseg:
+    name: "ZS-TreeSeg"
+    model_dir: ""
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_zstreeseg"
+
+  ours:
+    name: "Ours"
+    pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/predictions/compare_ours"
+
+method_order:
+  - unet
+  - deeplabv3plus
+  - mask_rcnn
+  - yolo_seg
+  - sam2_box
+  - zstreeseg
+  - ours
+
+evaluation:
+  iou_threshold: 0.5

@@ -1,0 +1,7 @@
+experiment_id,method,IoU,Dice,Precision,Recall,F1,truncation_errors,adhesion_errors,note
+E27_D_current_best,E13_D + HGB/GPU consensus,0.800359,0.887203,0.887953,0.854174,0.870736,155,0,current best on same 42-image region-blocked test
+E10_B_region_test,E10_B_conf020_iou070,0.800655,0.887424,0.850562,0.825995,0.838099,189,0,iou_threshold=0.5; gt=2839; pred=2757; matched=2345
+E28_B_adaptive_soft_nms_sam2_hybrid,adaptive_soft_nms_sam2_hybrid,0.760524,0.860634,0.725326,0.489257,0.58435,382,0,iou_threshold=0.5; gt=2839; pred=1915; matched=1389
+E28_C_hybrid_plus_E11_filter,adaptive_soft_nms_sam2_hybrid_E11,0.765564,0.864198,0.888962,0.473758,0.618107,396,0,iou_threshold=0.5; gt=2839; pred=1513; matched=1345
+E28_D_box_center_iterative,box_center_iterative,0.787435,0.879059,0.848749,0.824234,0.836312,191,0,iou_threshold=0.5; gt=2839; pred=2757; matched=2340
+E28_E_box_center_iterative_plus_E11,box_center_iterative_E11,0.787471,0.879082,0.904836,0.823882,0.862463,192,0,iou_threshold=0.5; gt=2839; pred=2585; matched=2339

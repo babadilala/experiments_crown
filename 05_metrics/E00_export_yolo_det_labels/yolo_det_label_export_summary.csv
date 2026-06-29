@@ -1,0 +1,8 @@
+item,value
+bbox_file_count,155
+exported_label_file_count,155
+total_boxes,9991
+class_0_eucalyptus,7637
+class_1_eucalyptus_truncated,2354
+uncertain_attribute_count_not_class,107
+missing_images,0

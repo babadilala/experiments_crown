@@ -1,0 +1,5 @@
+experiment_id,modules,F1,Recall,Precision,IoU,Dice,Boundary_F1,TP,FP,FN,E1_truncation,E2_adhesion,E3_missed_small_tree,E4_boundary_error,E5_false_positive,improvement_over_baseline_F1,improvement_over_baseline_Recall,improvement_over_baseline_Precision
+E13_A_best_E10_only,E10_conf020_iou070,0.84469,0.835052,0.854553,0.79978,0.886656,,8343,1420,1648,3584,150,336,1038,1182,0.003343,0.033831,-0.031152
+E13_B_best_E10_plus_E11,E10_conf020_iou070 + E11_combined_fp_filter,0.874895,0.83365,0.920433,0.800018,0.88682,,8329,720,1662,3578,147,339,1036,491,0.033548,0.032429,0.034728
+E13_C_best_E10_plus_E12,E10_low_conf_family + E12_small_box_keep_strategy,0.839044,0.857772,0.821117,0.798559,0.88585,,8570,1867,1421,3582,149,255,1067,1601,-0.002303,0.056551,-0.064588
+E13_D_best_E10_plus_E11_plus_E12,E10_low_conf_family + E12_small_box_keep_strategy + E11_combined_fp_filter,0.879263,0.85537,0.90453,0.798921,0.8861,,8546,902,1445,3578,146,258,1058,652,0.037916,0.054149,0.018825

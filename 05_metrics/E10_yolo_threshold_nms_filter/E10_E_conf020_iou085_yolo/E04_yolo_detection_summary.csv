@@ -1,0 +1,2 @@
+F1,Precision,Recall,box_shifted,box_too_large,box_too_small,dataset,experiment_id,fn,fp,gt_count,matching,mean_matched_iou,method,note,pred_count,tp
+0.666102791183641,0.6622477245745944,0.6700030027024322,11,586,207,benchmark_v1,E04_yolo_detection_baseline,3297,3414,9991,class_aware,0.8367123548019826,YOLO detect,custom IoU matching against benchmark bbox JSON; mAP is produced by YOLO val in runtime_summary.csv when training runs,10108,6694

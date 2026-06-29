@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E10_C_conf015_iou070,05_metrics/E10_yolo_threshold_nms_filter/E10_C_conf015_iou070_summary.csv,E1_truncation,3610,3610,0.52145,1978.0
+E10_C_conf015_iou070,05_metrics/E10_yolo_threshold_nms_filter/E10_C_conf015_iou070_summary.csv,E2_adhesion,167,181,0.024122,1978.0
+E10_C_conf015_iou070,05_metrics/E10_yolo_threshold_nms_filter/E10_C_conf015_iou070_summary.csv,E3_missed_small_tree,239,1036,0.034523,1978.0
+E10_C_conf015_iou070,05_metrics/E10_yolo_threshold_nms_filter/E10_C_conf015_iou070_summary.csv,E4_boundary_error,1052,1052,0.151957,1978.0
+E10_C_conf015_iou070,05_metrics/E10_yolo_threshold_nms_filter/E10_C_conf015_iou070_summary.csv,E5_false_positive,1855,1855,0.267947,1978.0
+E10_C_conf015_iou070,05_metrics/E10_yolo_threshold_nms_filter/E10_C_conf015_iou070_summary.csv,TOTAL,6923,7734,1.0,1978.0

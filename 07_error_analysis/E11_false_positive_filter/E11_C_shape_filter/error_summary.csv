@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E11_C_shape_filter,05_metrics/E11_false_positive_filter/E11_C_shape_filter_summary.csv,E1_truncation,3582,3582,0.638275,1978.0
+E11_C_shape_filter,05_metrics/E11_false_positive_filter/E11_C_shape_filter_summary.csv,E2_adhesion,150,160,0.026728,1978.0
+E11_C_shape_filter,05_metrics/E11_false_positive_filter/E11_C_shape_filter_summary.csv,E3_missed_small_tree,338,1268,0.060228,1978.0
+E11_C_shape_filter,05_metrics/E11_false_positive_filter/E11_C_shape_filter_summary.csv,E4_boundary_error,1030,1030,0.183535,1978.0
+E11_C_shape_filter,05_metrics/E11_false_positive_filter/E11_C_shape_filter_summary.csv,E5_false_positive,512,512,0.091233,1978.0
+E11_C_shape_filter,05_metrics/E11_false_positive_filter/E11_C_shape_filter_summary.csv,TOTAL,5612,6552,1.0,1978.0

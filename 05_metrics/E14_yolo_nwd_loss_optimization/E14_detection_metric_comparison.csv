@@ -1,0 +1,3 @@
+experiment_id,method,bbox_loss,threshold_strategy,Precision,Recall,mAP50,mAP50_95,seconds,checkpoint
+E04_yolo_detection_baseline,YOLO_CIoU_baseline,ciou,ultralytics_test_val,0.7425559318187772,0.7043409411497658,0.7555260252276887,0.47689843414521765,424.144,/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/runs/detect/03_runs/crown_E04_yolo_detection_baseline/train/weights/best.pt
+E14_A_yolo_ciou_nwd_train,YOLO_CIoU_NWD,0.5_CIoU_0.5_NWD,ultralytics_test_val,0.6808975598964606,0.7555720995087256,0.756496703166516,0.47896419457045136,442.129,/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/03_runs/crown_E14_yolo_nwd_loss_optimization/train_ciou_nwd/weights/best.pt

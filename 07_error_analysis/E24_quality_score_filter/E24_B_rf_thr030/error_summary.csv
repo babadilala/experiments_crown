@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E24_B_rf_thr030,05_metrics/E24_quality_score_filter/E24_B_rf_thr030_summary.csv,E1_truncation,3577,3577,0.643808,1978.0
+E24_B_rf_thr030,05_metrics/E24_quality_score_filter/E24_B_rf_thr030_summary.csv,E2_adhesion,146,157,0.026278,1978.0
+E24_B_rf_thr030,05_metrics/E24_quality_score_filter/E24_B_rf_thr030_summary.csv,E3_missed_small_tree,326,1234,0.058675,1978.0
+E24_B_rf_thr030,05_metrics/E24_quality_score_filter/E24_B_rf_thr030_summary.csv,E4_boundary_error,1019,1019,0.183405,1978.0
+E24_B_rf_thr030,05_metrics/E24_quality_score_filter/E24_B_rf_thr030_summary.csv,E5_false_positive,488,488,0.087833,1978.0
+E24_B_rf_thr030,05_metrics/E24_quality_score_filter/E24_B_rf_thr030_summary.csv,TOTAL,5556,6475,1.0,1978.0

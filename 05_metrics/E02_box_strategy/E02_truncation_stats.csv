@@ -1,0 +1,6 @@
+experiment_id,box_strategy,Recall,delta_recall_vs_raw,truncation_errors,delta_truncation_vs_raw,adhesion_errors,F1,IoU,note
+E02_A_raw_box_sam2,raw_box,0.987789,0.0,24,0,0,0.990565,0.832374,best
+E02_B_expand10_box_sam2,expand10,0.984186,-0.003603,37,13,0,0.987695,0.828307,
+E02_C_expand15_box_sam2,expand15,0.979782,-0.008007,49,25,0,0.983325,0.819338,
+E02_D_expand20_box_sam2,expand20,0.976179,-0.01161,57,33,0,0.980053,0.806898,
+E02_E_adaptive_expand_sam2,adaptive_expand,0.980683,-0.007106,50,26,0,0.984081,0.799558,

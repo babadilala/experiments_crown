@@ -1,0 +1,82 @@
+experiment:
+  id: E28_recall_iou_enhancement_modules
+  name: recall_iou_enhancement_modules
+  purpose: >
+    Prepare modular Recall/IoU enhancement components for the UAV RGB
+    eucalyptus crown pipeline without overwriting E13/E27 results.
+  baseline: E27_D_e13d_plus_hgb_gpu_consensus
+
+paths:
+  project_root: /home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown
+  image_dir: 01_data/benchmark_v1/images
+  gt_mask_dir: 01_data/benchmark_v1/gt_masks
+  gt_polygon_dir: 01_data/benchmark_v1/gt_polygons
+  train_split: 01_data/yolo_detection_v2_single_class/train.txt
+  val_split: 01_data/yolo_detection_v2_single_class/val.txt
+  test_split: 01_data/yolo_detection_v2_single_class/test.txt
+  yolo_data_yaml: 01_data/yolo_detection_v2_single_class/dataset.yaml
+  base_yolo_model: yolo11n.pt
+  sam2_config: configs/sam2/sam2_hiera_t.yaml
+  sam2_checkpoint: /home/yongjian/treedeeplearning/jiajiang/scripts_jiajiang1/sam2_hiera_tiny.pt
+  e13_prediction_dir: 04_predictions/E13_combined_best_strategy/E13_D_best_E10_plus_E11_plus_E12
+  e27_prediction_dir: 04_predictions/E27_e13d_e26_safe_hybrid/E27_D_e13d_plus_hgb_gpu_consensus
+
+outputs:
+  config_dir: 02_configs/E28_recall_iou_enhancement_modules
+  run_dir: 03_runs/crown_E28_recall_iou_enhancement_modules
+  prediction_dir: 04_predictions/E28_recall_iou_enhancement_modules
+  metrics_dir: 05_metrics/E28_recall_iou_enhancement_modules
+  visualization_dir: 06_visualizations/E28_recall_iou_enhancement_modules
+  weight_dir: 08_weights/checkpoints/E28_recall_iou_enhancement_modules
+  report_path: 09_reports/E28_recall_iou_enhancement_modules_report.md
+
+yolo_small_object:
+  # P2 means 4x downsampled feature map. It keeps fine texture for small crowns,
+  # so small trees are less likely to disappear before detection.
+  enable_p2_head: true
+  enable_cbam: true
+  bbox_loss: shape_iou
+  wiou_monotonic: false
+  small_anchor_sizes:
+    - [6, 8]
+    - [10, 12]
+    - [14, 16]
+  pretrained_load_strict: false
+
+sam2_prompt:
+  small_tree_area_threshold: 2860.0
+  high_conf_threshold: 0.60
+  prompt_policy:
+    normal_tree: box_center_point
+    small_tree: point_only
+    low_conf: point_only
+  iterative_refine_rounds: 2
+  centroid_positive_point: true
+
+learned_fp_filter:
+  architecture: mobilenet_v3_small
+  decision_threshold: 0.35
+  patch_size: 128
+  positive_iou_threshold: 0.50
+  negative_iou_threshold: 0.10
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.0003
+
+adaptive_nms:
+  method: soft_nms
+  default_iou_threshold: 0.50
+  dense_iou_threshold: 0.30
+  dense_window_size: 100
+  dense_count_threshold: 8
+  sigma: 0.50
+  score_threshold: 0.001
+
+sam2_lora:
+  rank: 8
+  alpha: 16
+  learning_rate: 0.0001
+  epochs: 20
+  batch_size: 1
+  mask_loss_bce_weight: 0.5
+  mask_loss_dice_weight: 0.5

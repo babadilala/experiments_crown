@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E23_crown_boundary_refinement,boundary_refine,benchmark_v1,E13_D_plus_boundary_refine,yolo_sam2_postprocess,0.800328,0.886947,0.904636,0.85547,0.879366,0.85547,472,0,iou_threshold=0.5; gt=9991; pred=9448; matched=8547

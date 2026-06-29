@@ -1,0 +1,4 @@
+method,method_key,TP,FP,FN,false_positive_count,missed_gt_count,E1_truncation,E2_adhesion,E3_missed_small_tree,E4_boundary_error,E5_false_positive,error_source
+A0_baseline_raw_box,baseline,8012,1026,1979,1026,1979,5,0,,,1026,/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/05_metrics/E05_yolo_box_guidance/E05_B_yolo_raw_box_sam2_per_image_metrics.csv
+A1_box_expand,box_expand,7971,1077,2020,1077,2020,5,0,,,1077,/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/05_metrics/E05_yolo_box_guidance/E05_C_yolo_expand15_box_sam2_per_image_metrics.csv
+A3_full,full,8552,896,1439,896,1439,3,0,,,896,/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/05_metrics/E13_combined_best_strategy/E13_D_best_E10_plus_E11_plus_E12_per_image_metrics.csv

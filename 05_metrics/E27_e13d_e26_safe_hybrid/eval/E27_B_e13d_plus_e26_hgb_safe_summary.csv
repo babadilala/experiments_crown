@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note,Boundary_F1,TP,FP,FN
+E27_B_e13d_plus_e26_hgb_safe,E27_B_e13d_plus_e26_hgb_safe,benchmark_v1_region_blocked_test,E10_E12_boxes,sam2_iou_selector,0.800304,0.887192,0.887221,0.85347,0.870018,0.85347,155,0,iou_threshold=0.5; gt=2839; pred=2731; matched=2423,0.7657438656840383,2423,308,416

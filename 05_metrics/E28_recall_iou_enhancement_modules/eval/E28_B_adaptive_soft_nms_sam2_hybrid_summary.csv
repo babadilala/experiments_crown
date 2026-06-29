@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E28_B_adaptive_soft_nms_sam2_hybrid,adaptive_soft_nms_sam2_hybrid,benchmark_v1_region_blocked_test,adaptive_soft_nms,sam2_hybrid_prompt,0.760524,0.860634,0.725326,0.489257,0.58435,0.489257,382,0,iou_threshold=0.5; gt=2839; pred=1915; matched=1389

@@ -1,0 +1,1 @@
+/home/yongjian/anaconda3/envs/dl-cuda13/bin/python 10_scripts/inference/run_cellpose_sam_with_boxes.py --experiment-id E03_B_expand15_cellpose_sam --image-dir 01_data/benchmark_v1/images --bbox-dir 01_data/benchmark_v1/bboxes --test-list 01_data/benchmark_v1/test_image_list.txt --output-dir 04_predictions/E03_B_expand15_cellpose_sam --device cuda

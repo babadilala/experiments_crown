@@ -1,0 +1,8 @@
+candidate_type,selected_count,selected_ratio
+raw_box_plus_E23_light_refine,894,0.28353948620361563
+micro_expand_box_1.03,597,0.18934348239771645
+micro_shrink_box_0.97,561,0.1779257849666984
+raw_box,396,0.12559467174119887
+box_plus_center_point,293,0.09292737075800825
+box_plus_weak_negative_points,243,0.07706945765937202
+micro_expand_box_1.05,169,0.053599746273390425

@@ -1,0 +1,20 @@
+project_root: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown"
+
+source_test:
+  image_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/01_data/benchmark_v1/images"
+  ann_path: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/01_data/benchmark_v1/gt_polygons"
+  pred_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/04_predictions/E13_combined_best_strategy/E13_D_best_E10_plus_E11_plus_E12"
+
+target_test:
+  image_dir: ""
+  ann_path: ""
+  pred_dir: ""
+
+evaluation:
+  iou_threshold: 0.5
+
+output:
+  table_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/results/tables"
+  figure_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/results/figures"
+  preview_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/results/previews"
+  log_dir: "/home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown/results/logs"

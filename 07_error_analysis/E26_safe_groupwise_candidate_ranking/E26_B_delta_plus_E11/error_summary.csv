@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E26_B_delta_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_B_delta_plus_E11_summary.csv,E1_truncation,886,886,0.569409,1792.0
+E26_B_delta_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_B_delta_plus_E11_summary.csv,E2_adhesion,42,44,0.026992,1792.0
+E26_B_delta_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_B_delta_plus_E11_summary.csv,E3_missed_small_tree,56,291,0.03599,1792.0
+E26_B_delta_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_B_delta_plus_E11_summary.csv,E4_boundary_error,352,352,0.226221,1792.0
+E26_B_delta_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_B_delta_plus_E11_summary.csv,E5_false_positive,220,220,0.141388,1792.0
+E26_B_delta_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_B_delta_plus_E11_summary.csv,TOTAL,1556,1793,1.0,1792.0

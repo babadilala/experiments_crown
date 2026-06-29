@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E26_D_expert_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_D_expert_plus_E11_summary.csv,E1_truncation,879,879,0.565637,1792.0
+E26_D_expert_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_D_expert_plus_E11_summary.csv,E2_adhesion,44,46,0.028314,1792.0
+E26_D_expert_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_D_expert_plus_E11_summary.csv,E3_missed_small_tree,56,293,0.036036,1792.0
+E26_D_expert_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_D_expert_plus_E11_summary.csv,E4_boundary_error,359,359,0.231017,1792.0
+E26_D_expert_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_D_expert_plus_E11_summary.csv,E5_false_positive,216,216,0.138996,1792.0
+E26_D_expert_plus_E11,05_metrics/E26_safe_groupwise_candidate_ranking/eval/E26_D_expert_plus_E11_summary.csv,TOTAL,1554,1793,1.0,1792.0

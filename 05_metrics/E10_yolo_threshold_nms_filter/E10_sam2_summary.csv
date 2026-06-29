@@ -1,0 +1,7 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E05_B_yolo_raw_box_sam2,yolo_raw_box_sam2,benchmark_v1,yolo_raw_box,sam2,0.801084,0.88753,0.885705,0.801221,0.841347,0.801221,678,0,iou_threshold=0.5; gt=9991; pred=9038; matched=8005
+E10_B_conf020_iou070,yolo_conf020_iou070_sam2,benchmark_v1,yolo_conf020_iou070,sam2,0.79978,0.886656,0.854553,0.835052,0.84469,0.835052,559,0,iou_threshold=0.5; gt=9991; pred=9763; matched=8343
+E10_C_conf015_iou070,yolo_conf015_iou070_sam2,benchmark_v1,yolo_conf015_iou070,sam2,0.798024,0.885494,0.800334,0.863377,0.830661,0.863377,439,0,iou_threshold=0.5; gt=9991; pred=10778; matched=8626
+E10_D_conf010_iou070,yolo_conf010_iou070_sam2,benchmark_v1,yolo_conf010_iou070,sam2,0.795912,0.884067,0.722438,0.892003,0.798316,0.892003,322,0,iou_threshold=0.5; gt=9991; pred=12336; matched=8912
+E10_E_conf020_iou085,yolo_conf020_iou085_sam2,benchmark_v1,yolo_conf020_iou085,sam2,0.79978,0.886656,0.854553,0.835052,0.84469,0.835052,559,0,iou_threshold=0.5; gt=9991; pred=9763; matched=8343
+E10_F_conf015_iou085,yolo_conf015_iou085_sam2,benchmark_v1,yolo_conf015_iou085,sam2,0.798024,0.885494,0.800334,0.863377,0.830661,0.863377,439,0,iou_threshold=0.5; gt=9991; pred=10778; matched=8626

@@ -1,0 +1,1 @@
+python3 10_scripts/data/check_yolo_label_consistency.py > 03_runs/crown_E00_yolo_label_check/log.txt 2>&1

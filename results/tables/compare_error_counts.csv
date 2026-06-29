@@ -1,0 +1,8 @@
+method,method_key,TP,FP,FN,false_positive_count,missed_gt_count
+U-Net,unet,1005,1109,8986,1109,8986
+DeepLabV3+,deeplabv3plus,1245,1227,8746,1227,8746
+Mask R-CNN,mask_rcnn,9172,1914,819,1914,819
+YOLO-seg,yolo_seg,9200,1833,791,1833,791
+SAM2 box,sam2_box,8360,1748,1631,1748,1631
+ZS-TreeSeg,zstreeseg,0,0,9991,0,9991
+Ours,ours,8552,896,1439,896,1439

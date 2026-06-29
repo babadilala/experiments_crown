@@ -1,0 +1,4 @@
+experiment_id,model,status,device,num_images,runtime_sec,note
+E03_A_expand15_sam2,sam2,finished,cuda,155,172.91,actual bbox strategy raw_box selected from E02
+E03_B_expand15_cellpose_sam,cellpose_sam,finished,cuda,155,939.12,runtime estimated from first mask and prediction_index file timestamps
+E03_C_expand15_light_model,light_model,planned,,0,,no runnable model configured

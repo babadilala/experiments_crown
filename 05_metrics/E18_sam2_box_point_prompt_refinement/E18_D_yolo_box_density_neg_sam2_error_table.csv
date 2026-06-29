@@ -1,0 +1,6 @@
+error_type,primary_count,primary_ratio,multi_label_count,recommended_action
+E1_truncation,4714,0.639881,4714,Improve box coverage or truncation-aware postprocessing.
+E2_adhesion,139,0.018868,150,Add adhesion separation or stronger instance split module.
+E3_missed_small_tree,358,0.048595,1264,Improve small-tree detection/segmentation recall.
+E4_boundary_error,863,0.117144,863,Refine boundaries with mask postprocessing or higher-resolution crops.
+E5_false_positive,1293,0.175512,1293,Tighten detection confidence/NMS or filter invalid masks.

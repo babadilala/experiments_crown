@@ -1,0 +1,6 @@
+threshold,prediction_dir,kept,removed
+0.3,04_predictions/E24_quality_score_filter/E24_B_rf_thr030,9085,363
+0.4,04_predictions/E24_quality_score_filter/E24_B_rf_thr040,8850,598
+0.5,04_predictions/E24_quality_score_filter/E24_B_rf_thr050,8543,905
+0.6,04_predictions/E24_quality_score_filter/E24_B_rf_thr060,8051,1397
+0.7,04_predictions/E24_quality_score_filter/E24_B_rf_thr070,7387,2061

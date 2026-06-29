@@ -1,0 +1,6 @@
+experiment_id,module,F1,Recall,Precision,IoU,Dice,removed_instances,kept_instances,E1_truncation,E2_adhesion,E3_missed_small_tree,E4_boundary_error,E5_false_positive,delta_F1_vs_E13_D,delta_Recall_vs_E13_D,delta_Precision_vs_E13_D
+E13_D_best_E10_plus_E11_plus_E12,baseline_final_method,0.879263,0.85537,0.90453,0.798921,0.8861,0,,3578,146,258,1058,652,0.0,0.0,0.0
+E19_eucalyptus_crown_morphology_filter,morphology_filter,0.879263,0.85537,0.90453,0.798921,0.8861,0,9448,3578,146,258,1058,652,0.0,0.0,0.0
+E20_rgb_vegetation_index_filter,rgb_vegetation_filter,0.879263,0.85537,0.90453,0.798921,0.8861,0,9448,3578,146,258,1058,652,0.0,0.0,0.0
+E22_small_tree_true_false_classifier,small_tree_feature_classifier,0.879263,0.85537,0.90453,0.798921,0.8861,0,9448,3578,146,258,1058,652,0.0,0.0,0.0
+E23_crown_boundary_refinement,boundary_refine,0.879366,0.85547,0.904636,0.800328,0.886947,0,9448,3524,147,258,1064,652,0.00010299999999996423,9.999999999998899e-05,0.0001060000000000505

@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E05_B_yolo_raw_box_sam2,05_metrics/E06_yolo_box_strategy/E06_yolo_box_strategy_summary.csv,E1_truncation,3609,3609,0.596332,1978.0
+E05_B_yolo_raw_box_sam2,05_metrics/E06_yolo_box_strategy/E06_yolo_box_strategy_summary.csv,E2_adhesion,142,151,0.023463,1978.0
+E05_B_yolo_raw_box_sam2,05_metrics/E06_yolo_box_strategy/E06_yolo_box_strategy_summary.csv,E3_missed_small_tree,447,1478,0.07386,1978.0
+E05_B_yolo_raw_box_sam2,05_metrics/E06_yolo_box_strategy/E06_yolo_box_strategy_summary.csv,E4_boundary_error,1024,1024,0.1692,1978.0
+E05_B_yolo_raw_box_sam2,05_metrics/E06_yolo_box_strategy/E06_yolo_box_strategy_summary.csv,E5_false_positive,830,830,0.137145,1978.0
+E05_B_yolo_raw_box_sam2,05_metrics/E06_yolo_box_strategy/E06_yolo_box_strategy_summary.csv,TOTAL,6052,7092,1.0,1978.0

@@ -1,0 +1,6 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E02_A_raw_box_sam2,raw_box_sam2,benchmark_v1,raw_box,sam2,0.832374,0.907599,0.993357,0.987789,0.990565,0.987789,24,0,iou_threshold=0.5; gt=9991; pred=9935; matched=9869
+E02_B_expand10_box_sam2,expand10_box_sam2,benchmark_v1,expand10,sam2,0.828307,0.905012,0.99123,0.984186,0.987695,0.984186,37,0,iou_threshold=0.5; gt=9991; pred=9920; matched=9833
+E02_C_expand15_box_sam2,expand15_box_sam2,benchmark_v1,expand15,sam2,0.819338,0.899421,0.986894,0.979782,0.983325,0.979782,49,0,iou_threshold=0.5; gt=9991; pred=9919; matched=9789
+E02_D_expand20_box_sam2,expand20_box_sam2,benchmark_v1,expand20,sam2,0.806898,0.891562,0.983959,0.976179,0.980053,0.976179,57,0,iou_threshold=0.5; gt=9991; pred=9912; matched=9753
+E02_E_adaptive_expand_sam2,adaptive_expand_sam2,benchmark_v1,adaptive_expand,sam2,0.799558,0.886791,0.987503,0.980683,0.984081,0.980683,50,0,iou_threshold=0.5; gt=9991; pred=9922; matched=9798

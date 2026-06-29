@@ -1,0 +1,4 @@
+boxes,boxes_per_image,class_0_eucalyptus,class_1_eucalyptus_truncated,class_1_ratio,high_density_images,images,label_error_images,missing_labels,other_class,small_box_ratio,small_boxes,split
+5643,62.7,5643,0,0.0,15,90,0,0,0,0.42902711323763953,2421,train
+1509,65.6086956521739,1509,0,0.0,6,23,0,0,0,0.5964214711729622,900,val
+2839,67.5952380952381,2839,0,0.0,18,42,0,0,0,0.5903487143360339,1676,test

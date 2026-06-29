@@ -1,0 +1,2 @@
+/home/yongjian/anaconda3/envs/dl-cuda13/bin/python 10_scripts/analysis/classify_errors.py
+/home/yongjian/anaconda3/envs/dl-cuda13/bin/python 10_scripts/visualization/plot_error_charts.py

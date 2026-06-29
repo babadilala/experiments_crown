@@ -1,0 +1,5 @@
+E03 dependency report
+
+- Cellpose-SAM dependency is now available in dl-cuda13 and E03_B was rerun.
+- No project-local weight file was found under 08_weights/pretrained/cellpose_sam/. Cellpose v4 loaded its default CPSAM model from its own model cache/default mechanism.
+- E03_C light_model remains planned/deprecated because no architecture/checkpoint is configured.

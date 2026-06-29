@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E07_A_yolo_crop_tiny,sam3_yolo_box_crop_tiny,benchmark_v1,yolo_raw_box_limited5,sam3,0.0,0.0,0.0,0.0,0.0,0.0,42,0,iou_threshold=0.5; gt=148; pred=0; matched=0

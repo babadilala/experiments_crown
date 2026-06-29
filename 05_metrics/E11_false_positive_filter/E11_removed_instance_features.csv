@@ -1,0 +1,6 @@
+experiment_id,removed_instances,mean_yolo_conf_removed,median_mask_area_removed,median_mask_box_ratio_removed,top_remove_reasons,small_mask_removed,low_ratio_removed,low_solidity_removed,high_aspect_removed,low_conf_area_abnormal_removed
+E11_A_mask_area_filter,575,0.496686,17.0,0.005449,mask_area_too_small:572;mask_area_too_large:3,572,0,0,0,0
+E11_B_box_mask_ratio_filter,670,0.494388,23.0,0.007193,mask_box_ratio_too_low:670,0,670,0,0,0
+E11_C_shape_filter,690,0.48601,26.0,0.007895,solidity_too_low:654;aspect_ratio_too_high:67,0,0,654,67,0
+E11_D_conf_area_joint_filter,673,0.493217,23.0,0.007246,mask_box_ratio_too_low:670;mask_area_too_small:572;low_conf_and_area_abnormal:18;mask_area_too_large:3,572,670,0,0,18
+E11_E_combined_fp_filter,714,0.484559,26.0,0.007849,mask_box_ratio_too_low:670;solidity_too_low:654;mask_area_too_small:572;aspect_ratio_too_high:67;low_conf_and_area_abnormal:18;mask_area_too_large:3,572,670,654,67,18

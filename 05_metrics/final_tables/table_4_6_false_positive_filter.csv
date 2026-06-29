@@ -1,0 +1,6 @@
+experiment_id,base_input_experiment,filter_type,F1,Recall,Precision,IoU,Dice,Boundary_F1,TP,FP,FN,removed_instances,kept_instances,E1_truncation,E2_adhesion,E3_missed_small_tree,E4_boundary_error,E5_false_positive
+E11_A_mask_area_filter,E10_B_conf020_iou070,mask_area_filter,0.869701,0.834751,0.907706,0.799824,0.886687,,8340,848,1651,575,9188,3581,147,337,1043,610
+E11_B_box_mask_ratio_filter,E10_B_conf020_iou070,box_mask_ratio_filter,0.874345,0.835052,0.917519,0.79978,0.886656,,8343,750,1648,670,9093,3582,150,338,1037,513
+E11_C_shape_filter,E10_B_conf020_iou070,shape_filter,0.874108,0.833951,0.918329,0.799973,0.886789,,8332,741,1659,690,9073,3582,150,338,1030,512
+E11_D_conf_area_joint_filter,E10_B_conf020_iou070,conf_area_joint_filter,0.874168,0.834751,0.917492,0.799824,0.886687,,8340,750,1651,673,9090,3579,147,339,1042,513
+E11_E_combined_fp_filter,E10_B_conf020_iou070,combined_fp_filter,0.874895,0.83365,0.920433,0.800018,0.88682,,8329,720,1662,714,9049,3578,147,339,1036,491

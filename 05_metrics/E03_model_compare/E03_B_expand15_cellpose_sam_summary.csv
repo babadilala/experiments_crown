@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E03_B_expand15_cellpose_sam,cellpose_sam,benchmark_v1,raw_box,cellpose_sam,0.774404,0.872431,0.000897,0.0002,0.000327,0.0002,2354,0,iou_threshold=0.5; gt=9991; pred=2230; matched=2

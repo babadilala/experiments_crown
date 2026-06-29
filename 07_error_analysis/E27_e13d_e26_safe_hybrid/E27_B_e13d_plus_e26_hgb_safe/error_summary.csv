@@ -1,0 +1,7 @@
+selected_experiment_id,selected_from,error_type,primary_count,multi_label_count,primary_ratio,small_tree_area_threshold
+E27_B_e13d_plus_e26_hgb_safe,05_metrics/E27_e13d_e26_safe_hybrid/eval/E27_B_e13d_plus_e26_hgb_safe_summary.csv,E1_truncation,985,985,0.609907,1792.0
+E27_B_e13d_plus_e26_hgb_safe,05_metrics/E27_e13d_e26_safe_hybrid/eval/E27_B_e13d_plus_e26_hgb_safe_summary.csv,E2_adhesion,42,43,0.026006,1792.0
+E27_B_e13d_plus_e26_hgb_safe,05_metrics/E27_e13d_e26_safe_hybrid/eval/E27_B_e13d_plus_e26_hgb_safe_summary.csv,E3_missed_small_tree,61,292,0.037771,1792.0
+E27_B_e13d_plus_e26_hgb_safe,05_metrics/E27_e13d_e26_safe_hybrid/eval/E27_B_e13d_plus_e26_hgb_safe_summary.csv,E4_boundary_error,309,309,0.191331,1792.0
+E27_B_e13d_plus_e26_hgb_safe,05_metrics/E27_e13d_e26_safe_hybrid/eval/E27_B_e13d_plus_e26_hgb_safe_summary.csv,E5_false_positive,218,218,0.134985,1792.0
+E27_B_e13d_plus_e26_hgb_safe,05_metrics/E27_e13d_e26_safe_hybrid/eval/E27_B_e13d_plus_e26_hgb_safe_summary.csv,TOTAL,1615,1847,1.0,1792.0

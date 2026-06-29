@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E01_A_full_image_sam2,full_image_sam2,benchmark_v1,none,sam2,0.769125,0.866132,0.726224,0.390551,0.507941,0.390551,1585,0,iou_threshold=0.5; gt=9991; pred=5373; matched=3902

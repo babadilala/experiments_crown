@@ -1,0 +1,3 @@
+cd /home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown
+bash 03_runs/crown_E27_e13d_e26_safe_hybrid/run_e27_pipeline.sh
+

@@ -1,0 +1,2 @@
+experiment_id,method,dataset,box_strategy,model,IoU,Dice,Precision,Recall,F1,match_rate,truncation_errors,adhesion_errors,note
+E11_B_box_mask_ratio_filter,box_mask_ratio_filter,benchmark_v1,yolo_conf020_iou070_filtered,sam2,0.79978,0.886656,0.917519,0.835052,0.874345,0.835052,559,0,iou_threshold=0.5; gt=9991; pred=9093; matched=8343

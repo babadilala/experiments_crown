@@ -1,0 +1,3 @@
+cd /home/yongjian/treedeeplearning/jiajiang/experiment/experiments_crown
+bash 03_runs/crown_E26_safe_groupwise_candidate_ranking/run_e26_pipeline.sh --dry-run --force
+bash 03_runs/crown_E26_safe_groupwise_candidate_ranking/run_e26_pipeline.sh --force

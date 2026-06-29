@@ -1,0 +1,1 @@
+/home/yongjian/anaconda3/envs/dl-cuda13/bin/python 10_scripts/quality/run_quality_score_filter.py --experiment-id E24_quality_score_filter --model random_forest --n-folds 5 --thresholds 0.3 0.4 0.5 0.6 0.7
